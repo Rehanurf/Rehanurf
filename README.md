@@ -1,43 +1,61 @@
-# 💫 About Me:
-👨‍💻 React Native Developer | UI/UX Designer  
-Building scalable mobile applications and user-centered SaaS platforms.
+# Hi, I'm Rehan Ahmed 👋
 
-🤝 Open to collaborating on React Native apps & design systems.
+### Web Security Analyst | Application Security
 
-🌱 Currently learning advanced mobile architecture & performance optimization.
+I'm a Web Security Analyst interested in identifying web application vulnerabilities, analyzing client-side security risks, and improving application security.
 
-💬 Ask me about React Native, UI/UX, Design Systems & Frontend Development.
+### 🔐 About Me
 
+- 💼 Currently working as a **Web Security Analyst at DomDog**.
+- 🔍 Working on third-party JavaScript risk assessment, security alert triage, and remediation reporting.
+- 🛡️ Practicing Web Application Security through PortSwigger Web Security Academy and Hack The Box.
+- 🧪 Building hands-on security labs using Burp Suite, Nmap, and Wazuh SIEM.
+- 🎓 B.Tech in Computer Science Engineering (2025).
+- 💡 Previous experience in SaaS product development and frontend engineering.
+
+### 🛠️ Technical Skills
+
+**Web Application Security**
+- OWASP Top 10
+- SQL Injection, XSS, CSRF, IDOR
+- Vulnerability Assessment & Triage
+- Third-Party JavaScript Risk Analysis
+
+**Security Tools**
+- Burp Suite (Proxy, Repeater)
+- Nmap
+- Wazuh SIEM
+
+**Networking & Systems**
+- HTTP/HTTPS, TCP/IP, DNS, SSH
+- Linux (Ubuntu, Kali Linux)
+- Log Analysis
+
+**Programming & Development**
+- HTML5, CSS3, JavaScript
+- Python, Bash
+- React.js
+- Git & GitHub
+
+### 🚀 Projects & Security Labs
+
+**1. Wazuh SIEM Home Lab | 2026**
+- Deployed a two-system Wazuh SIEM environment using Ubuntu 24.04.
+- Practiced agent enrollment and Agent–Manager communication.
+- Configured centralized monitoring using agent.conf and ossec.conf.
+- Monitored endpoint package activity through system logs.
+
+**2. Web Application Security Labs | Ongoing**
+- Practiced vulnerability assessment and exploitation in SQL Injection, XSS, CSRF, and IDOR labs.
+- Used Burp Suite Proxy and Repeater to intercept and analyze HTTP requests.
+- Explored client-side and server-side security vulnerabilities.
+
+### 🌐 Connect With Me
+
+- **LinkedIn:** https://linkedin.com/in/rehan-ahmed-394296235/
+- **Email:** rehanurf@gmail.com
+- **Portfolio:** https://mzeerehann.github.io/Portfolio/
 
 ---
 
-## 🌐 Connect With Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/rehan-ahmed-394296235/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Rehanurf@gmail.com)
-
----
-
-# 💻 Tech Stack:
-
-### 📱 Mobile & Frontend
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🎨 UI/UX & Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&logo=adobexd&logoColor=FF61F6)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-
-### ⚙ Tools
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-A08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Rehanurf&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rehanurf&theme=tokyonight&hide_border=true&layout=compact)
+*Learning, building, testing, and documenting my journey in cybersecurity.*
