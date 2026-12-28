@@ -1,61 +1,30 @@
-# Hi, I'm Rehan Ahmed 👋
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Rehan
+==============================================================================================================================
 
-### Web Security Analyst | Application Security
+Security Analyst | Client-Side Security & SIEM
+----------------------------------------------
 
-I'm a Web Security Analyst interested in identifying web application vulnerabilities, analyzing client-side security risks, and improving application security.
+I'm a Security Analyst specializing in client-side script analysis, third-party threat triage, and web application security (OWASP Top 10). With a background in Frontend Development and UI/UX Design, I bridge the gap between building clean interfaces and securing them. Currently building a Wazuh SIEM home lab and exploring hardware security.
 
-### 🔐 About Me
+* 🌍  I'm based in Bangalore
+* 🖥️  See my portfolio at [LinkedIn](http://linkedin.com/in/rehan-ahmed-394296235/)
+* ✉️  You can contact me at [rehanurf@gmail.com](mailto:rehanurf@gmail.com)
+* 🧠  I'm currently learning SIEM Log Collection, Custom Decoders & Threat Detection
+* 👥  I'm looking to collaborate on Web security research, bug hunting, and open-source security tools
 
-- 💼 Currently working as a **Web Security Analyst at DomDog**.
-- 🔍 Working on third-party JavaScript risk assessment, security alert triage, and remediation reporting.
-- 🛡️ Practicing Web Application Security through PortSwigger Web Security Academy and Hack The Box.
-- 🧪 Building hands-on security labs using Burp Suite, Nmap, and Wazuh SIEM.
-- 🎓 B.Tech in Computer Science Engineering (2025).
-- 💡 Previous experience in SaaS product development and frontend engineering.
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
+</p>
 
-### 🛠️ Technical Skills
+### Socials
 
-**Web Application Security**
-- OWASP Top 10
-- SQL Injection, XSS, CSRF, IDOR
-- Vulnerability Assessment & Triage
-- Third-Party JavaScript Risk Analysis
+<p align="left"> <a href="https://www.github.com/Rehanurf" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="http://www.medium.com/rehann-ahmad" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" alt="Medium" title="Medium" /> </picture> </a> <a href="https://www.linkedin.com/in/rehan-ahmed-394296235/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+### Badges
 
-**Security Tools**
-- Burp Suite (Proxy, Repeater)
-- Nmap
-- Wazuh SIEM
+<b>My GitHub Stats</b>
 
-**Networking & Systems**
-- HTTP/HTTPS, TCP/IP, DNS, SSH
-- Linux (Ubuntu, Kali Linux)
-- Log Analysis
+<a href="http://www.github.com/Rehanurf"><img src="https://github-readme-stats.vercel.app/api?username=Rehanurf&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=0891b2&icon_color=0891b2&bg_color=0f172a&hide_border=true&show_icons=true" alt="Rehanurf's GitHub stats" /></a>
 
-**Programming & Development**
-- HTML5, CSS3, JavaScript
-- Python, Bash
-- React.js
-- Git & GitHub
+<a href="http://www.github.com/Rehanurf"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Rehanurf&stroke=0891b2&background=0f172a&ring=0891b2&fire=0891b2&currStreakNum=0891b2&currStreakLabel=0891b2&sideNums=0891b2&sideLabels=0891b2&dates=0891b2&hide_border=true" /></a>
 
-### 🚀 Projects & Security Labs
-
-**1. Wazuh SIEM Home Lab | 2026**
-- Deployed a two-system Wazuh SIEM environment using Ubuntu 24.04.
-- Practiced agent enrollment and Agent–Manager communication.
-- Configured centralized monitoring using agent.conf and ossec.conf.
-- Monitored endpoint package activity through system logs.
-
-**2. Web Application Security Labs | Ongoing**
-- Practiced vulnerability assessment and exploitation in SQL Injection, XSS, CSRF, and IDOR labs.
-- Used Burp Suite Proxy and Repeater to intercept and analyze HTTP requests.
-- Explored client-side and server-side security vulnerabilities.
-
-### 🌐 Connect With Me
-
-- **LinkedIn:** https://linkedin.com/in/rehan-ahmed-394296235/
-- **Email:** rehanurf@gmail.com
-- **Portfolio:** https://mzeerehann.github.io/Portfolio/
-
----
-
-*Learning, building, testing, and documenting my journey in cybersecurity.*
+<a href="https://github.com/Rehanurf" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehanurf&langs_count=10&title_color=0891b2&text_color=0891b2&icon_color=0891b2&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
