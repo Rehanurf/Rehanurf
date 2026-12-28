@@ -23,8 +23,8 @@ I'm a Security Analyst specializing in client-side script analysis, third-party 
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/Rehanurf"><img src="https://github-readme-stats.vercel.app/api?username=Rehanurf&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=0891b2&icon_color=0891b2&bg_color=0f172a&hide_border=true&show_icons=true" alt="Rehanurf's GitHub stats" /></a>
+<a href="http://www.github.com/Rehanurf"><img src="https://github-readme-stats.vercel.app/api?username=Rehanurf&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=0891b2&icon_color=3382ed&bg_color=0f172a&hide_border=true&show_icons=true" alt="Rehanurf's GitHub stats" /></a>
 
 <a href="http://www.github.com/Rehanurf"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Rehanurf&stroke=0891b2&background=0f172a&ring=0891b2&fire=0891b2&currStreakNum=0891b2&currStreakLabel=0891b2&sideNums=0891b2&sideLabels=0891b2&dates=0891b2&hide_border=true" /></a>
 
-<a href="https://github.com/Rehanurf" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehanurf&langs_count=10&title_color=0891b2&text_color=0891b2&icon_color=0891b2&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://github.com/Rehanurf" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehanurf&langs_count=10&title_color=0891b2&text_color=0891b2&icon_color=3382ed&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
